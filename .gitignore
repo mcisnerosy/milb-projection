@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.exec
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+.db
+.sqlite3
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/nb_checkpoints/*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data (we don't want to commit raw/processed data)
+data/
