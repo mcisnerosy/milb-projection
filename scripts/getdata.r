@@ -1,6 +1,4 @@
 library(baseballr)
 library(dplyr)
-df <- bref_standings_on_date("2015-0800", "NL East", from = FALSE)
-write.csv(df, "data/testdata.csv", row.names = FALSE)
-mlbdata <- try(mlb_baseball_stats())
-write.csv(mlbdata, "data/testdata3.csv", row.names = FALSE)
+mlb_data_2915 <- bref_daily_batter("2016-04-02", "2016-11-03")
+write.csv(mlb_data_2915, "data/raw/mlb_batting_stats/mlb_dailybatter-2016.csv")
