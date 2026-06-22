@@ -1,0 +1,11 @@
+# Change Summary - 2026-06-22
+
+## Code & Data Corrections
+- **Data Source Correction**: Switched from team-level MiLB statistics (`data/raw/milb_team/`) to player-level MiLB statistics (`data/raw/milb_player_batting/`). This fixed a `KeyError: 'Name'` during analysis as the team files lacked the necessary 'Name' column.
+- **Analysis Scope**: The notebook `notebooks/orgdata.ipynb` now correctly identifies players who moved from MiLB to MLB between the 2015 and 2016 seasons.
+- **Metrics**: Implemented a calculation to measure improvement using the average OPS (On-base Plus Slugging) across both leagues for the transition years.
+
+## Data Structure Overview
+- **MLB Data**: Located in `data/raw/mlb_batting_stats/` (Daily batter stats for 2015, 2016).
+- **MiLB Data**: Located in `data/raw/milb_player_batting/` (AAA season batting stats for 2015, 2016).
+- **Player Data**: Additional historical player data available in `data/raw/milb_player_data/`.
